@@ -3,6 +3,7 @@
 If you encounter a flaky test in your PR's CI run which is not caused by changes in your PR itself you should not simply re-run the CI.  You should:
 
 * Mark the test with `#[ignore = "flaky"]`.
+  * `#[cfg_attr(target_os = "windows", ignore = "flaky")]` works for platform-specific ignores.
 * Create an issue labelled `flaky-test` for this specific test.
   * Optionally assign this to a relevant person if you have a reasonable guess at this.
 
